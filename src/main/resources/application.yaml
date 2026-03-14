@@ -1,5 +1,0 @@
-spring:
-  application:
-    name: inditex-price-manager
-  profiles:
-    active: local
