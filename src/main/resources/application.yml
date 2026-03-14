@@ -3,6 +3,9 @@ spring:
     name: inditex-price-manager
   profiles:
     active: local
+  threads:
+    virtual:
+      enabled: true
 
 management:
   endpoints:
