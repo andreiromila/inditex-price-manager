@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: inditex-price-manager
+  profiles:
+    active: local
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
+  endpoint:
+    health:
+      # Kubernetes probes (liveness & readiness)
+      probes:
+        enabled: true
